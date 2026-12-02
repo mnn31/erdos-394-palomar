@@ -30,7 +30,7 @@ sources:
       - "P. Erdős"
       - "R. R. Hall"
     type: article
-    location: "J. Austral. Math. Soc. Ser. A 25 (1978), 479-485, p. 481"
+    location: "J. Austral. Math. Soc. Ser. A (1978), 479-485, p. 481"
     relationship: background
     note: "Source of the question about t_{n-k}(n!)."
   - title: "Erdős Problem 394"
