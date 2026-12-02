@@ -1,0 +1,89 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Erdős Problem 394: the limsup of t_{n-3}(n!)/n is 2"
+  description: >-
+    For integers k and n let t_k(n) be the least positive m such that n divides the product
+    m(m+1)...(m+k-1). Erdős and Hall (1978) studied t_{n-k}(n!). This formalization proves that
+    limsup over n of t_{n-3}(n!)/n equals 2. The upper bound comes from Kummer's theorem on carries
+    and a counting argument; the lower bound is attained along n = 3^y via a sieve with the Chinese
+    remainder theorem.
+  authors:
+    - "Manan Gupta"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Manan Gupta"
+
+classification:
+  arxiv: ["math.NT"]
+  msc2020: ["11A41", "11B65"]
+
+sources:
+  - title: "limsup t_{n-3}(n!)/n = 2"
+    type: original-proof
+    relationship: other
+    note: >-
+      First presented in this formalization and in google-deepmind/formal-conjectures#8268.
+  - title: "On some unconventional problems on the divisors of integers"
+    authors:
+      - "P. Erdős"
+      - "R. R. Hall"
+    type: article
+    location: "J. Austral. Math. Soc. Ser. A 25 (1978), 479-485, p. 481"
+    relationship: background
+    note: "Source of the question about t_{n-k}(n!)."
+  - title: "Erdős Problem 394"
+    authors:
+      - "T. Bloom"
+    type: web discussion
+    location: "https://www.erdosproblems.com/394"
+    relationship: background
+    note: "Statement of the problem."
+
+related_formalizations:
+  - id: "https://github.com/mnn31/erdos-lean/blob/d521df7b70dfb0d24a2132f00bef4fe607b8c38c/ErdosLean/Erdos394Limsup.lean"
+    relationship: supersedes
+    note: "The same proof on Lean 4.33.1."
+
+status:
+  scope: >-
+    Formalized: the statement in Challenge.lean. Not claimed: the other parts of Erdős
+    Problem 394, which remain open.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+
+automation:
+  methods:
+    - method: agent
+      models: ["Claude Opus"]
+      framework: "Claude Code"
+      tool_setup: "Proofs and Lean formalization assisted with Claude (Anthropic): agents found the argument and wrote the Lean proof; agent referees checked it."
+      cost:
+        wall_time: "about two days of agent runs"
+        spend_usd: "subscription-based"
+        hardware: "API-only, plus a local machine for Lean builds"
+      prompting_notes: "n/a"
+  spend_usd: "subscription-based"
+  notes: "Manan Gupta directed the work, checked the build and axioms, and is responsible for this submission."
+
+fidelity:
+  divergences: "None known."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "none"
+  notes: "Three agent referees checked the argument; the formal-conjectures statement was approved by a reviewer on PR #8268."
+
+alignment:
+  namespace: "Erdos394"
+  statements:
+    - source: "Erdős and Hall, t_{n-3}(n!)"
+      lean: "Erdos394.erdos_394.variants.factorial_sub_three_limsup"
+      module: "Challenge"
+      status: "proved"
+      note: "limsup t_{n-3}(n!)/n = 2."
+
+acknowledgements: "Built on Mathlib. The statement follows the formal-conjectures project."
