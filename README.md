@@ -7,8 +7,6 @@ such that `n` divides `m (m + 1) ⋯ (m + k - 1)`. This project proves in Lean 4
 `Challenge.lean` has the statement, `Solution.lean` the proof. The statement follows
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures).
 
-Proofs and Lean formalization assisted with Claude (Anthropic).
-
 ```bash
 lake exe cache get
 lake build
