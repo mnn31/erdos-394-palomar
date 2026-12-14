@@ -24,7 +24,7 @@ sources:
     type: original-proof
     relationship: other
     note: >-
-      First presented in this formalization; the statements are also proposed to formal-conjectures in google-deepmind/formal-conjectures#8268.
+      First presented by the author on 24 November 2026, together with a Lean proof, in google-deepmind/formal-conjectures#8268, which links the Lean file in mnn31/erdos-lean listed under related_formalizations. No earlier publication is known. This submission contains the same proof, ported from Lean 4.33.1 to the Lean module system.
   - title: "On some unconventional problems on the divisors of integers"
     authors:
       - "P. Erdős"
@@ -44,7 +44,7 @@ sources:
 related_formalizations:
   - id: "https://github.com/mnn31/erdos-lean/blob/d521df7b70dfb0d24a2132f00bef4fe607b8c38c/ErdosLean/Erdos394Limsup.lean"
     relationship: supersedes
-    note: "The same proof on Lean 4.33.1."
+    note: "The author's earlier version of this proof (Lean 4.33.1), linked from formal-conjectures#8268 since 24 November 2026; ported here to the module system with the same argument."
 
 status:
   scope: >-
